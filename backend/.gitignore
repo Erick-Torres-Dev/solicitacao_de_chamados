@@ -1,0 +1,21 @@
+# dependências
+node_modules/
+
+# variáveis sensíveis
+.env
+
+# logs
+logs/
+*.log
+npm-debug.log*
+
+# sistema
+.DS_Store
+Thumbs.db
+
+# cobertura de testes
+coverage/
+
+# arquivos temporários
+tmp/
+temp/
